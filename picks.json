@@ -530,7 +530,7 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1731272394309538477",
   "video": "I got one for the gym because I like caffeine\u2026 \ud83d\udd25\ud83d\udd25\nKickBallz Peppermint Caffeinated Gum \u2013 21\n#TikTokShopBlackFriday #TikT",
   "added": "2026-11-04T17:27",
-  "sold_out": false
+  "sold_out": true
  },
  {
   "n": 42,
@@ -1193,6 +1193,19 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1731586576092533376",
   "video": "Create creatine gummies taste like sweet berries \ud83c\udf53\nCreate Creatine Monohydrate Gummies\n#create #creatinegummies #TikTokS",
   "added": "2026-12-04T12:43",
+  "sold_out": false
+ },
+ {
+  "n": 93,
+  "key": "neurowatermelonenergyfocusgumsugarfreewithnaturalcaffeineltheaninevitaminb12b6no",
+  "title": "Neuro Watermelon Energy & Focus Gum - Sugar Free with Natural Caffeine, L-Theanine, Vitamin B12 & B6 | No Jitters, No Crash",
+  "url": "https://www.tiktok.com/shop/pdp/1732380620274962563",
+  "img": "img/neurowatermelonenergyfocusgumsugarfreewithnaturalcaffeinelth.jpg",
+  "cat": "Supplements",
+  "price": "$24.99",
+  "tt_url": "https://www.tiktok.com/shop/pdp/1732380620274962563",
+  "video": "Neuro gum tastes like summer vibes \ud83c\udf49\nNeuro Watermelon Energy & Focus Gum\n#neuro #TikTokShopHolidayHaul #TikTokShopNewYea",
+  "added": "2026-12-06T17:06",
   "sold_out": false
  }
 ]
