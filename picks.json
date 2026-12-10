@@ -192,7 +192,7 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1729593048476979669",
   "video": "",
   "added": "2026-11-02T10:19",
-  "sold_out": true
+  "sold_out": false
  },
  {
   "n": 16,
@@ -279,7 +279,7 @@
   "url": "https://www.amazon.com/dp/B0FHJH85NH?tag=philliphasdea-20",
   "img": "img/3bottlesofgolibestsellerbundleashwagandhaksm66applecidervine.jpg",
   "cat": "Supplements",
-  "price": "$34.80",
+  "price": "$33.95",
   "tt_url": "https://www.tiktok.com/shop/pdp/1729589345444205063",
   "video": "",
   "added": "2026-11-02T10:19",
@@ -409,7 +409,7 @@
   "url": "https://www.tiktok.com/shop/pdp/1732691617602834896",
   "img": "img/nighttimemagnesiumsignaturetrio3piece15ozbodycaresethydratin.jpg",
   "cat": "Supplements",
-  "price": "$40.00",
+  "price": "$30.00",
   "tt_url": "https://www.tiktok.com/shop/pdp/1732691617602834896",
   "video": "",
   "added": "2026-11-02T10:19",
@@ -747,7 +747,7 @@
   "url": "https://www.amazon.com/dp/B07JMDYDVJ?tag=philliphasdea-20",
   "img": "img/sofyrerodentrepellentpouches12pouchesnaturalrodentrepellentw.jpg",
   "cat": "Other Finds",
-  "price": "$29.00",
+  "price": "$29.70",
   "tt_url": "https://www.tiktok.com/shop/pdp/1729505002971305054",
   "video": "Not one\u2026 Not two\u2026 \ud83d\udd25\ud83d\udd25\nSoFyre Rodent Repellent Pouches (12 Pouches)\n#TikTokShopBlackFriday #TikTokShopCreatorPicks #Discov",
   "added": "2026-11-09T15:34",
@@ -881,7 +881,7 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1732775254864072939",
   "video": "Not one\u2026 Not two\u2026 You can actually get two\u2026 \ud83d\udd25\ud83d\udd25\nmedicube Deep Moisture Body Lotion\n#TikTokShopBlackFriday #TikTokShopCrea",
   "added": "2026-11-14T00:14",
-  "sold_out": true
+  "sold_out": false
  },
  {
   "n": 69,
@@ -1063,7 +1063,7 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1732835223317745899",
   "video": "medicube body peel shot leaves skin silky \u2728\nmedicube Smooth & Clear Body Care Set\n#medicube #bodypeel #TikTokShopBlackFr",
   "added": "2026-11-27T23:33",
-  "sold_out": true
+  "sold_out": false
  },
  {
   "n": 83,
@@ -1141,7 +1141,7 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1731154088031588802",
   "video": "the SKIN1004 set feels like a gentle hug \ud83e\udd0d\nSKIN1004 Shop Must-Have Sensitive Skin Set\n#skin1004 #sensitiveskinset #TikTo",
   "added": "2026-12-02T15:46",
-  "sold_out": true
+  "sold_out": false
  },
  {
   "n": 89,
@@ -1215,7 +1215,7 @@
   "url": "https://www.amazon.com/dp/B0HLBJ5Y7T?tag=philliphasdea-20",
   "img": "img/newcatakorliposomalberberinesupplement600mgberberinehclcompl.jpg",
   "cat": "Supplements",
-  "price": "$24.99",
+  "price": "$21.24",
   "tt_url": "https://www.tiktok.com/shop/pdp/1732773162209022174",
   "video": "Cata-Kor berberine's earthy taste at breakfast \ud83c\udf3f\nNEW Cata-Kor Liposomal Berberine Supplement\n#catakor #TikTokShopHoliday",
   "added": "2026-12-06T17:06",
@@ -1271,6 +1271,19 @@
   "tt_url": "https://www.tiktok.com/shop/pdp/1732395186996679671",
   "video": "the MuscleTech peptide I sip after workouts \ud83d\ude0b\nMuscleTech Metabolic Peptide 320\n#muscletech #TikTokShopHolidayHaul #TikTo",
   "added": "2026-12-09T22:46",
+  "sold_out": false
+ },
+ {
+  "n": 99,
+  "key": "leefarfreshjuicyduoherfreshintimateskinsprayherjuicywomensprobioticbundle",
+  "title": "LeeFar Fresh & Juicy Duo - Her Fresh Intimate Skin Spray & Her Juicy Women\u2019s Probiotic Bundle",
+  "url": "https://www.tiktok.com/shop/pdp/1732271571233772167",
+  "img": "img/leefarfreshjuicyduoherfreshintimateskinsprayherjuicywomenspr.jpg",
+  "cat": "Supplements",
+  "price": "$21.89",
+  "tt_url": "https://www.tiktok.com/shop/pdp/1732271571233772167",
+  "video": "LeeFar fresh spray after yoga \ud83e\uddd8\nLeeFar Fresh & Juicy Duo\n#leefar #TikTokShopHolidayHaul #TikTokShopNewYearNewMe #TikTokS",
+  "added": "2026-12-10T15:18",
   "sold_out": false
  }
 ]
